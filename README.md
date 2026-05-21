@@ -12,6 +12,8 @@
 > A production-grade, self-hosted AI inference middleware for Intel Core Ultra heterogeneous platforms.  
 > Decouples local edge context purification from remote cloud LLM generation.
 
+> **Author: MA  YUE**
+
 </div>
 
 ---
@@ -359,4 +361,4 @@ python npu_bridge_daemon.py
 
 ---
 
-*Sovereign V2.8 | 2026-05-22*
+*Sovereign V2.8 | **Author: MA  YUE** | 2026-05-22*
