@@ -1,4 +1,4 @@
-# Sovereign V2.8 — Heterogeneous Edge-Cloud AI Inference Gateway
+# Heterogeneous Edge-Cloud AI Inference Gateway v2.8 (Sovereign V2.8)
 
 <div align="center">
 
@@ -163,8 +163,8 @@ Neither handles long-context workloads efficiently.
 ### Installation
 
 ```bash
-git clone https://github.com/LYMAYUE/sovereign-v2.8.git
-cd sovereign-v2.8
+git clone https://github.com/LYMAYUE/Heterogeneous-Edge-Cloud-AI-Inference-Gateway-v2.8.git
+cd Heterogeneous-Edge-Cloud-AI-Inference-Gateway-v2.8
 pip install -r requirements.txt
 ```
 
@@ -248,7 +248,7 @@ numpy>=1.26.0
 ## 🗂 Project Structure
 
 ```
-sovereign-v2.8/
+Heterogeneous-Edge-Cloud-AI-Inference-Gateway-v2.8/
 ├── README.md
 ├── requirements.txt
 ├── npu_bridge_daemon.py      # Main daemon (FastAPI + OpenVINO routing)
@@ -275,7 +275,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 # 中文说明
 
-## Sovereign V2.8 — 异构端-云 AI 推理网关
+## Heterogeneous Edge-Cloud AI Inference Gateway v2.8 (Sovereign V2.8 — 异构端-云 AI 推理网关)
 
 **Sovereign V2.8** 是一套生产级、自托管的 AI 推理中间件，专为 Intel Core Ultra 异构计算平台（Meteor Lake / Lunar Lake）设计。它将本地边缘端上下文提纯与远程云端 LLM 文本生成完全解耦，实现在极度压缩上下文的同时保持领域关键词物理级召回率，并大幅降低云端 Token 开销与推理延迟。
 
@@ -323,8 +323,8 @@ $$S_{\text{cross}}'(c_j, G) = S_{\text{cross}}(c_j, G) + 1.5 \cdot \mathbb{I}\!\
 ## 快速开始
 
 ```bash
-git clone https://github.com/LYMAYUE/sovereign-v2.8.git
-cd sovereign-v2.8
+git clone https://github.com/LYMAYUE/Heterogeneous-Edge-Cloud-AI-Inference-Gateway-v2.8.git
+cd Heterogeneous-Edge-Cloud-AI-Inference-Gateway-v2.8
 pip install -r requirements.txt
 python npu_bridge_daemon.py
 # 守护进程自动检测 GPU 拓扑，将模型引流至 GPU.0
